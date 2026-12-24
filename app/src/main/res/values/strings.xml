@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_offline">Offline</string>
+
+    <string name="explore_subtitle">Curated high-resolution gallery</string>
+    <string name="featured_label">SIGNATURE EDITION</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_set_wallpaper">Set Wallpaper</string>
+    <string name="action_applying">Applying…</string>
+    <string name="action_applied_both">Applied to Home &amp; Lock Screen</string>
+    <string name="action_applied_home">Applied to Home Screen</string>
+    <string name="action_applied_lock">Applied to Lock Screen</string>
+    <string name="action_apply_failed">Could not apply wallpaper. Try again.</string>
+
+    <string name="target_both">Both</string>
+    <string name="target_home">Home</string>
+    <string name="target_lock">Lock</string>
+
+    <string name="category_all">All</string>
+    <string name="category_curated">Curated</string>
+    <string name="category_nature">Nature</string>
+    <string name="category_architecture">Architecture</string>
+    <string name="category_minimal">Minimal</string>
+    <string name="category_monochrome">Mono</string>
+
+    <string name="status_offline_ready">Offline ready</string>
+    <string name="status_cached">Cached</string>
+    <string name="status_offline_mode">Offline mode · showing cached</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_load_more">Load more</string>
+    <string name="loading_more">Loading more artwork…</string>
+
+    <string name="cache_save">Save offline</string>
+    <string name="cache_saving">Saving…</string>
+    <string name="cache_saved">Saved offline</string>
+    <string name="cache_all_favorites">Cache all</string>
+    <string name="cache_clear">Clear cache</string>
+    <string name="cache_cleared">Downloaded cache cleared</string>
+    <string name="cache_sheet_title">Offline Cache</string>
+    <string name="cache_clear_title">Clear downloaded cache?</string>
+    <string name="cache_clear_body">Signature wallpapers stay available offline. Downloaded images will be removed to free space.</string>
+    <string name="cache_confirm_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any wallpaper to save it here for quick access and offline caching.</string>
+    <string name="action_browse_gallery">Explore Gallery</string>
+
+    <string name="offline_title">Offline Library</string>
+    <string name="offline_empty_title">Nothing cached yet</string>
+    <string name="offline_empty_body">Save wallpapers offline so they load instantaneously without a connection.</string>
+    <string name="offline_summary_label">LOCAL STORAGE</string>
+    <string name="offline_bundled_note">Signature editions are always built in</string>
+
+    <string name="search_placeholder">Search artist or title…</string>
+    <string name="action_clear_search">Clear search</string>
+
+    <string name="cd_favorite_add">Add to favorites</string>
+    <string name="cd_favorite_remove">Remove from favorites</string>
+    <string name="cd_quick_apply">Apply wallpaper with one tap</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_toggle_clock_preview">Toggle lock screen preview</string>
+    <string name="cd_open_cache_manager">Open offline cache details</string>
+    <string name="cd_download_offline">Cache wallpaper offline</string>
+    <string name="cd_remove_cache">Remove from offline cache</string>
+    <string name="cd_wallpaper_preview">Full screen wallpaper preview</string>
+    <string name="cd_search">Search wallpapers</string>
+    <string name="cd_refresh">Refresh gallery</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+
+    <string name="search_empty_title">No matches found</string>
+    <string name="search_empty_body">Try another keyword or clear your category filter.</string>
+    <string name="action_reset_filters">Reset filters</string>
+    <string name="preview_clock_hint">Tap image to toggle controls</string>
+    <string name="bundled_badge">Signature</string>
+    <string name="artist_label_prefix">by %1$s</string>
+    <string name="favorites_count_format">%1$d saved</string>
+    <string name="offline_count_format">%1$d ready offline</string>
+</resources>

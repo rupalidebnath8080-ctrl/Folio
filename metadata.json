@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Curated wallpaper gallery with a clean adaptive grid, real offline caching, favorites, and single-tap wallpaper applying.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
